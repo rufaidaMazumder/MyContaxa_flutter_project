@@ -1,16 +1,4 @@
 # mycontaxa
-
 A new Flutter project.
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+This is a contact manager app built with flutter using dart language. You can save contact number with name, email address, short description. You can search the contact by name and also can sort the contact profiles with time or first letter of their name. The contact can be saved as starred also.
